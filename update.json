@@ -1,0 +1,12 @@
+{
+  "latestVersion": "1.0.1",
+  "latestBuildNumber": 2,
+  "minSupportedBuildNumber": 1,
+  "isMandatory": false,
+  "title": "تحديث تجريبي لتطبيق رخصة 1.0.1",
+  "releaseNotes": [
+    "تحسينات في الواجهة وإضافة نظام التحقق من التحديثات التلقائي",
+    "تحديث بيانات معهد لاميتريز للتدريب والتأهيل"
+  ],
+  "downloadUrl": "https://github.com/MosabSoft/rukhsa-updates/releases/download/v1.0.1/app-arm64-v8a-release.apk"
+}

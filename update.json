@@ -1,9 +1,9 @@
 {
   "latestVersion": "1.0.1",
-  "latestBuildNumber": 2,
+  "latestBuildNumber": 1,
   "minSupportedBuildNumber": 1,
   "isMandatory": false,
-  "title": "تحديث تجريبي لتطبيق رخصة 1.0.1",
+  "title": "تحديث تجريبي لتطبيق رخصة 1.0.0",
   "releaseNotes": [
     "تحسينات في الواجهة وإضافة نظام التحقق من التحديثات التلقائي",
     "تحديث بيانات معهد لاميتريز للتدريب والتأهيل"
